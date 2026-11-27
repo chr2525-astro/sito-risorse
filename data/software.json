@@ -54,6 +54,21 @@
 
 
       ]
+    },
+
+    {
+      "nome": "Elaborazione Immagini",
+
+      "links": [
+
+{"tipo": "software","titolo": "Siril","descrizione": "Stacking e elaborazione immagini - Linux, macOS, Windows","url": "https://siril.org/"},
+{"tipo": "software","titolo": "Seti Astro Suite Pro","descrizione": "Stacking e elaborazione immagini - Linux, macOS, Windows","url": "https://www.setiastro.com/"},
+{"tipo": "software","titolo": "Astrowizard","descrizione": "Stacking e elaborazione immagini con percorso guidato - Linux, macOS, Windows","url": "https://astrowizard.lukomatico.com/"}
+
+
+
+
+      ]
     }
 
 

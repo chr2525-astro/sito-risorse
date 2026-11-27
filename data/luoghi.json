@@ -1,5 +1,10 @@
 {
   "luoghi": [
+      {
+      "nome": "Trento",
+      "latitudine": 46.06787,
+      "longitudine": 11.12108
+    },
     {
       "nome": "Roma",
       "latitudine": 41.9028,
@@ -34,11 +39,6 @@
       "nome": "Cagliari",
       "latitudine": 39.2238,
       "longitudine": 9.1217
-    },
-    {
-      "nome": "Trento",
-      "latitudine": 46.06787,
-      "longitudine": 11.12108
     },
     {
       "nome": "Venezia",
